@@ -1,0 +1,13 @@
+{
+  "customMode": true,
+  "instrumental": true,
+  "model": "V4_5ALL",
+  "callBackUrl": "https://fatally-famous-sheatfish.cloudpub.ru:443/callback",
+  "prompt": "acid synth melody",
+  "style": "Electronic",
+  "title": "synth",
+  "negativeTags": "drums",
+  "styleWeight": 0.7,
+  "weirdnessConstraint": 0.2,
+  "audioWeight": 0.9
+}

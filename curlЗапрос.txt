@@ -1,0 +1,18 @@
+curl.exe -X POST https://api.sunoapi.org/api/v1/generate `
+  -H "Authorization: Bearer dd9c501ebf0f845d5032df16f0d9052f" `
+  -H "Content-Type: application/json" `
+  -d '{
+    "customMode": true,
+    "instrumental": true,
+    "model": "V4_5ALL",
+    "callBackUrl": "https://cvrgo-95-26-194-66.a.free.pinggy.link/callback",
+    "prompt": "A calm piano track",
+    "style": "Classical",
+    "title": "Test Track"
+  }'
+
+cd 'D:\studying\ВКР TD'
+curl.exe -X POST https://api.sunoapi.org/api/v1/generate `
+  -H "Authorization: Bearer dd9c501ebf0f845d5032df16f0d9052f" `
+  -H "Content-Type: application/json" `
+  -d '@request.json'

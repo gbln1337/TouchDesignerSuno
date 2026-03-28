@@ -1,0 +1,3 @@
+cd 'D:\studying\ВКР TD'; python run_suno_pipeline.py
+
+
